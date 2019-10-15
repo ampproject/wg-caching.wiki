@@ -20,7 +20,7 @@
 *   Builds include http://cdn.ampproject.org/v0/validator.json which is usable for autocomplete tooling.
 *   Fixit and similar resolved issues:
     *   Validator now warns when `template=foo` attribute doesn't match a `<template id=>` value on the page.
-    *   [#23977](https://github.com/ampproject/amphtml/issues/23977)Support for checking the current length of the pages' custom CSS via a special always-error attribute: ![length-check](https://user-images.githubusercontent.com/25519/66858615-80d58b00-ef3e-11e9-89e6-2be4f3a55201.png)
+    *   [#23977](https://github.com/ampproject/amphtml/issues/23977) Support for checking the current length of the pages' custom CSS via a special always-error attribute: ![length-check](https://user-images.githubusercontent.com/25519/66858615-80d58b00-ef3e-11e9-89e6-2be4f3a55201.png)
     *   [#23259](https://github.com/ampproject/amphtml/issues/23259) `symbol` SVG attributes.
     *   [#18059](https://github.com/ampproject/amphtml/issues/18059) `rel` attribute whitespace sensitivity.
     *   [#18091](https://github.com/ampproject/amphtml/issues/18091) Incorrect extension error for amp-carousel.
