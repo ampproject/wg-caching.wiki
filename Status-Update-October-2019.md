@@ -3,10 +3,10 @@
 ### Signed Exchanges
 
 *   Open Sourced [Web Packager](https://github.com/google/webpackager), a non-AMP signed exchange generation tool in GoLang. Plan to extend this to support signing of non-AMP pages, like the AMP Packager, with no AMP dependencies.
-*   Open Sourced [libsxg](https://github.com/google/libsxg), a C++ library for generating Signed Exchanges.
+*   Open Sourced [libsxg](https://github.com/google/libsxg), a C library for generating Signed Exchanges.
 *   Progress on an implementation of the ACME protocol in the [AMP Packager](https://github.com/ampproject/amppackager) which will enable automated provisioning of Signed Exchange certificates.
 *   Signed Exchange AMP Partner, Cloudflare, at 100% of opt-in users.
-*   Working group members attended IETF 105 to discuss Signed Exchanges during the Signed Exchange Birds of a Feather meeting.
+*   Working group members attended IETF 105 to discuss Signed Exchanges during the Signed Exchange side meeting.
 *   Progress with Google Search Console to show validator errors. Not yet live.
 
 ### AMP Validator
@@ -39,7 +39,7 @@
 *   Complete Google Search Console integration with Signed Exchanges to show detailed debugging error messages for partners integrating with the AMP Packager or custom implementations.
 *   Complete ACME library integration in AMP Packager.
 *   Web Packager to become a full web-server that supports serving Signed Exchanges as a non-AMP replacement for AMP Packager.
-*   Working group will be attending IETF 106 to discuss the Signed Exchange specification.
+*   Working group will be attending IETF 106 to discuss the Signed Exchange specification at the Birds of a Feather.
 
 ### AMP Validator
 
