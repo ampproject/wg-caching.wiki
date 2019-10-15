@@ -30,6 +30,7 @@
 ### AMP Cache
 
 *   Change to prevent referrer policy inheriting for documents in AMP viewer in Safari.
+*   [#24407](https://github.com/ampproject/amphtml/issues/24407) Cloudflare cache deprecated.
 
 ## What's next
 
