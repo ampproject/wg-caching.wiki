@@ -2,12 +2,12 @@
 
 ### Signed Exchanges
 
-*   Open Sourced [Web Packager](https://github.com/google/webpackager), a non-AMP signed exchange generation tool in GoLang. Plan to extend this to support signing of non-AMP pages, like the AMP Packager, with no AMP dependencies.
+*   Open Sourced [Web Packager](https://github.com/google/webpackager), a non-AMP signed exchange generation tool in GoLang. Plan to extend this to support signing and serving of non-AMP pages, like the AMP Packager, with no AMP dependencies.
 *   Open Sourced [libsxg](https://github.com/google/libsxg), a C library for generating Signed Exchanges.
 *   Progress on an implementation of the ACME protocol in the [AMP Packager](https://github.com/ampproject/amppackager) which will enable automated provisioning of Signed Exchange certificates.
 *   Signed Exchange AMP Partner, Cloudflare, at 100% of opt-in users.
 *   Working group members attended IETF 105 to discuss Signed Exchanges during the Signed Exchange side meeting.
-*   Progress with Google Search Console to show validator errors. Not yet live.
+*   Progress with Google Search Console to show Signed Exchange errors. Not yet live.
 
 ### AMP Validator
 
