@@ -4,8 +4,11 @@ Previous Update: [October 2019](https://github.com/ampproject/wg-caching/wiki/St
 
 ### Signed Exchanges
 
-* **AMP Packager Version 3.0 [release](https://github.com/ampproject/amppackager/pull/386).** Google currently supports v1 - v3, but would prefer to increase the minimum supported version soon. Includes bug fixes, ACME certificate management, and self-signed certs in development mode
-* **[ACME certificate management](https://github.com/ampproject/amppackager/pull/361/files) in AMP Packager.** Labelled experimental currently.
+* **AMP Packager Version 3.0 [release](https://github.com/ampproject/amppackager/pull/386).** Google currently supports v1 - v3, but would prefer to increase the minimum supported version soon. Includes:
+  * bug fixes
+  * **[ACME certificate management](https://github.com/ampproject/amppackager/pull/361/files) in AMP Packager.** Labelled experimental currently.
+  * self-signed certs in development mode
+  * health check endpoint
 * **Attendance at IETF 106**. Discussed the Signed Exchange specification at the Birds of a Feather.
 * **Released [SXG nginx module](https://github.com/google/nginx-sxg-module).** Accepted into the nginx debian distribution.
 * **Progress on web packager and as a web server.** Incomplete, expect completion by next status update.
