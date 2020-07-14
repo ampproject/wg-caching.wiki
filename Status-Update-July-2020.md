@@ -11,7 +11,7 @@ Previous Update: [February 2020](https://github.com/ampproject/wg-caching/wiki/S
 * **Web Packager**
   * Released HTTP Server implementation
   * ACME module, integration in-progress
-* **Non-AMP Search Support** Google Search now support non-AMP Signed Exchanges, look for a larger announcement soon.
+* **Non-AMP Search Support** Early google search support for non-AMP Signed Exchanges, look for a larger announcement soon.
 * **Attendance at IETF 107**
 * **Breakout talk at OpenJS Conf**: "Fixing AMP URLs" breakout on June 25, 2020
 
